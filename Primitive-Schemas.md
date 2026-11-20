@@ -47,11 +47,10 @@ const output = packet.unpack(packet.pack(input));
 // output === { enabled: true, value: 0x1234, signed: -42 }
 ```
 
-**Byte layout:** Object fields are alphabetical:
-`[enabled:1][signed:i16 LE][value:u16 LE]` (5 bytes total).
-`i8.pack(-42)` and `new I8().pack(-42)` both encode one fixed byte (`d6`);
-`bool` and `new Bool()` are equivalent one-byte schemas. Multi-byte numbers
-use little-endian order by default.
+**Byte layout:** Object fields are alphabetical:  
+`[enabled:1][signed:i16 LE][value:u16 LE]` (5 bytes total).  
+`i8.pack(-42)` and `new I8().pack(-42)` both encode one fixed byte (`d6`);  
+`bool` and `new Bool()` are equivalent one-byte schemas. Multi-byte numbers use little-endian order by default.
 
 Integer writes use the corresponding `DataView` behavior for values outside
 the representable range. For 64-bit values, use `bigint` when preserving the
