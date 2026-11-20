@@ -2,7 +2,7 @@
 
 `struct.ts` is a TypeScript library for describing binary layouts and packing
 and unpacking typed values. Define a schema from reusable primitive and
-composite types, then use it to create or read an `ArrayBuffer`.
+composite types, then use it to create or read an `ArrayBuffer`. And it's fast too! :)
 
 ## Features
 
