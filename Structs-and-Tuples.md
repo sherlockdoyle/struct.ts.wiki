@@ -52,8 +52,7 @@ because `label` is variable-size.
 
 `struct(definition, true)` creates a `PartialStruct`. Its `set(cursorOrBuffer,
 values)` method writes only supplied fixed-width fields and skips the others,
-leaving their bytes untouched. Variable-width fields cannot be omitted from a
-partial update. `PartialStruct` is also available as a class. This is useful
+leaving their bytes untouched. Variable-width fields cannot be omitted. `PartialStruct` is also available as a class. This is useful
 when updating a subset of a record while preserving the rest of the binary
 layout.
 
